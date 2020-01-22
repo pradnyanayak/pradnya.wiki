@@ -20,3 +20,6 @@ we use the following equipments for project:
 |1.|ardunio mega 2560|939|http://dl.flipkart.com/dl/sunrobotics-arduino-mega-2560-r3/p/itmf45skq6yzhskt?pid=ETYF29HCBSDAZU3Y&cmpid=product.share.pp|
 |2.|Servo motor|185|http://dl.flipkart.com/dl/electrobot-sg90-servo-motor-rc-robot-helicopter-airplane-boat-control-electronic-hobby-kit/p/itmfgu78fm5ema8p?pid=EHKFGU2NQREGAGCU&cmpid=product.share.pp|
 |3.|ping pong balls|220|http://dl.flipkart.com/dl/cosco-stiga-cup-ping-pong-table-tennis-ball/p/itmf3umv5tt3pwng?pid=BALEZTF36FUXTYHG&cmpid=product.share.pp|
+|4.|Speed controller|199|https://www.amazon.in/dp/B00ZCI3ENU/ref=cm_sw_r_wa_awdo_t1_P9ckEbQEDFX5Y|
+|5.|IR sensor|149|http://dl.flipkart.com/dl/sunrobotics-ir-infrared-obstacle-avoidance-sensor-module/p/itmf2nn7ytyfe5uf?pid=ETYF2MTN9RF24GF3&cmpid=product.share.pp|
+
