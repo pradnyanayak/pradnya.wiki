@@ -1,11 +1,12 @@
 # 1.Gathering pertinent
 Need statement: To make the ball launcher using servo and dc motor
+
 1.1 Question and answers
 
 |sl no|Questions|answers|objectives\functions\constraint|
 |-----|---------|-------|-------------------------------|
-|1.|is it automatic\manual|automatic|objective|
-|2.|number of balls to be launched|10 balls per minute|constraint|
+|1.|Is it automatic\manual|automatic|objective|
+|2.|Number of balls to be launched|10 balls per minute|constraint|
 |3.|What is the size of the ball|table tennis|objective|
 |4.|Portable\stationary|portable|objective|
 |5.|user friendly?|yes|objective|
