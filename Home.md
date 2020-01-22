@@ -31,7 +31,7 @@ The purpose of this project is to innovate a low-cost table tennis robot with un
 ## Materials Description:
 Arduino mega
 The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino mega is a widely used open-source micro controller board based on the Microchip ATmega328P micro controller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.
-![ardunio mega](https://camo.githubusercontent.com/f37f30b84232e5eaf4106774de3002577dc861b4/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f312f31632f41726475696e6f2d756e6f2e6a7067)
+![ardunio mega](https://solarbotics.com/wp-content/uploads/50452-img_5106-2.jpg)
 
 ## Arduino uno
 
@@ -84,9 +84,5 @@ Registered jack (RJnn) – are commonly used in telephone (RJ11) and computer ne
 RCA connectors – are often used for audio, low-resolution composite video signals, or other low-frequency applications requiring a shielded cable.
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
-
-[8]
-
-Jumper Wires[9]
 
 
